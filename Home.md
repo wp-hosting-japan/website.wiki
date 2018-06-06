@@ -29,11 +29,13 @@
 
 ### WordPress のセキュリティ
 - WordPress のリリースサイクルとセキュリティ
+  * https://capitalp.jp/2017/05/22/wordpress-major-minor-release-and-automatic-updates/
 - WordPress クイックインストール
 - WordPress の自動更新
 - PHP 7 へのアップグレード方法
   * 超初心者を想定するのでPHPとは？から書いたほうがいいかも。
   * アップグレードの必要性も書いたほうがいい。
+  * チュートリアル (https://github.com/WordPress/servehappy-resources/blob/master/tutorials/hosting-specific/tutorials-ja.md)
 - WAF の有効化方法
   * PHPと同じく超初心者向け。WAFとは？から。
 - HTTPS の構成方法
